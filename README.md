@@ -31,7 +31,9 @@ I prefer to understand how a market, legal workflow, or business system actually
 
 I value clear reasoning, practical outcomes, and honest treatment of limitations. A sound system is not defined by how complex its wrappers look, but by whether illegal states are unrepresentable, failures surface loudly before deployment, and the product solves a real problem under real constraints.
 
-### Contact
+### Engagement & Contact
 
-- **LinkedIn:** [linkedin.com/in/witthaya-maidee](https://www.linkedin.com/in/witthaya-maidee/)
-- **Work & Research Enquiries:** `witthayamaidee@gmail.com`
+Selectively available across Bangkok, Sydney/Australia, Canada, and Global Remote for two engagement tracks:
+- **Product, Applied R&D & AI Governance Leadership** — full-time Senior, Staff, Principal, or Director-level roles at high-bar technology and financial organizations.
+- **Retained Commercial Advisory** — paid, scoped B2B mandates on zero-trust multi-agent control planes, Full-Rust product architecture, and institutional risk guardrails.
+- **Direct Contact:** [linkedin.com/in/witthaya-maidee](https://www.linkedin.com/in/witthaya-maidee/) · `witthayamaidee@gmail.com`
