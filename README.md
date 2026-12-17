@@ -23,6 +23,7 @@ In early 2026, I scaled into 12-to-14-hour daily sprints across multiple paid co
 - **[D-LAWS](https://d-laws.app/) (`L Square Technology`):** Co-Founder leading business and product strategy for a Thai LegalTech joint venture built on a **100% Rust backend** for searching and summarizing Supreme Court rulings, Administrative Court decisions, Council of State opinions, and Thai statutes, working alongside senior software engineering, accounting, and legal partners.
 - **[TransisQuant](https://transisquant.app/):** Non-Executive Strategic Board Director advising on product direction and pre-execution risk analytics for a multi-leg options payoff workspace.
 - **[Open Finance Research Lab](https://github.com/witthaya-quant/Open-Finance-Research-Lab):** Independent `Apache-2.0` project sharing selected quantitative finance models, market-mechanics notes, and reproducible analytical tools.
+- **Engineering Note:** [What Broke Across 27,000 Experimental Rust Modules (and How We Govern Coding Agents Now)](https://github.com/witthaya-quant/witthaya-quant/blob/main/notes/governing-coding-agents.md)
 - **Agentic Verification Tooling** *(Upcoming)*: Lightweight offline verification CLIs and open `Apache-2.0` schemas for multi-agent software delivery.
 
 ### How I Approach Problems
