@@ -1,6 +1,6 @@
 # Kenny (Witthaya Maidee)
 
-**Product Strategy & Applied AI Research · Multi-Agent Governance · Full-Rust Systems**  
+**AI-Native Systems Architecture ,Product Strategy & Applied AI Research · Multi-Agent Governance · Full-Rust Systems**  
 LegalTech · FinTech · Quantitative Risk & Market Microstructure (Bangkok / Sydney)
 
 I have worked in financial markets across Sydney and Bangkok since 2012, mainly across proprietary derivatives trading, market making, and trading-related businesses. Over the past four years, that work brought me directly into software product strategy and governing multi-agent engineering workflows.
